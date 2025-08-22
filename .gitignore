@@ -1,0 +1,83 @@
+# ---- Python / FastAPI ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+*.sqlite3
+db.sqlite3
+instance/
+.env
+.env.*
+*.db
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Byte-compiled / cache
+*.pyc
+*.pkl
+*.cache
+.mypy_cache/
+.pytest_cache/
+.pyre/
+.dmypy.json
+dmypy.json
+
+# Coverage / testing
+.coverage
+coverage/
+*.cover
+htmlcov/
+
+# ---- Node / React ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Build outputs
+/build
+/dist
+.cache/
+*.tsbuildinfo
+
+# Env files (React)
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ---- Logs ----
+logs
+*.log
+logs/*.log
+logs/**/*.log
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Editors / IDEs ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Misc ----
+*.bak
+*.tmp
+*.orig
